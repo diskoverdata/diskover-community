@@ -1,4 +1,6 @@
 elasticsearch==7.13.4
-confuse==1.6.0
-requests==2.33.0
-setuptools==75.6.0
+confuse>=2.3.1
+requests>=2.33.0
+setuptools>=75.6.0
+pywin32>=302; sys_platform == "win32"
+psutil>=5.8.0; sys_platform == "win32"
